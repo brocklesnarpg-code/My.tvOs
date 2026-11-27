@@ -1,0 +1,280 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My.tvOs</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 35px 55px;
+    background: #080b18;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    height: 65px;
+    font-size: 22px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+    color: #bcbcc8;
+}
+
+nav span:first-child {
+    background: white;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 25px;
+}
+
+.status {
+    margin-left: auto;
+    font-size: 18px;
+}
+
+.hero {
+    height: 370px;
+    margin-top: 35px;
+    padding: 65px;
+    border-radius: 25px;
+    background:
+      radial-gradient(ellipse at 75% 70%, #655b9a, transparent 50%),
+      linear-gradient(110deg, #15182d, #33304c, #111a32);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+.hero h1 {
+    font-size: 65px;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 19px;
+    color: #ddd;
+}
+
+.watch {
+    margin-top: 25px;
+    padding: 14px 28px;
+    border: 0;
+    border-radius: 12px;
+    font-size: 17px;
+}
+
+.planet {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: linear-gradient(140deg, #f0c3a0, #7276a8, #26385e);
+    box-shadow: 0 0 75px #7774a5;
+}
+
+.dots {
+    text-align: center;
+    padding: 18px;
+    color: #999;
+}
+
+.dots span:first-child {
+    color: white;
+}
+
+h2 {
+    font-size: 25px;
+    margin-top: 25px;
+}
+
+.apps {
+    display: flex;
+    gap: 22px;
+    overflow: hidden;
+    padding: 15px 5px;
+}
+
+.tile {
+    min-width: 145px;
+    height: 115px;
+    border-radius: 18px;
+    background: #171a2c;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: bold;
+    border: 2px solid #292c40;
+}
+
+.tile:first-child {
+    border: 3px solid white;
+    box-shadow: 0 0 18px #ffffff70;
+}
+
+.label {
+    text-align: center;
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+.youtube { background: #fff; color: #f00; }
+.netflix { background: #090909; color: #e50914; }
+.prime { background: #172d52; color: #48baff; }
+.disney { background: #071b4b; color: #fff; }
+.hotstar { background: #10152f; color: #fff; }
+.jio { background: #39205f; color: #ed8bff; }
+
+.content {
+    display: flex;
+    gap: 20px;
+    overflow: hidden;
+}
+
+.poster {
+    min-width: 190px;
+    height: 125px;
+    border-radius: 12px;
+    background: linear-gradient(140deg, #303c55, #141726);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+@media(max-width: 800px) {
+    body {
+        padding: 20px;
+    }
+
+    header {
+        gap: 15px;
+    }
+
+    nav {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        padding: 30px;
+        height: 280px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .planet {
+        width: 150px;
+        height: 150px;
+    }
+
+    .tile {
+        min-width: 115px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">tv</div>
+
+    <nav>
+        <span>Home</span>
+        <span>Movies</span>
+        <span>TV Shows</span>
+        <span>Apps</span>
+        <span>Settings</span>
+    </nav>
+
+    <div class="status">Wi-Fi &nbsp; 9:41 PM</div>
+</header>
+
+<section class="hero">
+    <div>
+        <h1> tv</h1>
+        <p>The best of TV. All in one place.</p>
+        <button class="watch">▶ Watch Now</button>
+    </div>
+
+    <div class="planet"></div>
+</section>
+
+<div class="dots">● ○ ○</div>
+
+<h2>Apps</h2>
+
+<section class="apps">
+    <div>
+        <div class="tile"> tv</div>
+        <div class="label">Apple TV</div>
+    </div>
+
+    <div>
+        <div class="tile youtube">▶</div>
+        <div class="label">YouTube</div>
+    </div>
+
+    <div>
+        <div class="tile netflix">N</div>
+        <div class="label">Netflix</div>
+    </div>
+
+    <div>
+        <div class="tile prime">prime</div>
+        <div class="label">Prime Video</div>
+    </div>
+
+    <div>
+        <div class="tile disney">Disney+</div>
+        <div class="label">Disney+</div>
+    </div>
+
+    <div>
+        <div class="tile hotstar">hotstar</div>
+        <div class="label">Hotstar</div>
+    </div>
+
+    <div>
+        <div class="tile jio">JioCinema</div>
+        <div class="label">JioCinema</div>
+    </div>
+</section>
+
+<h2>Continue Watching</h2>
+
+<section class="content">
+    <div class="poster">PUSHPA<br>THE RISE</div>
+    <div class="poster">AVATAR<br>THE WAY OF WATER</div>
+    <div class="poster">SPIDER-MAN<br>NO WAY HOME</div>
+    <div class="poster">OPPENHEIMER</div>
+    <div class="poster">INTERSTELLAR</div>
+</section>
+
+<h2>Apps &amp; Games</h2>
+
+</body>
+</html>
